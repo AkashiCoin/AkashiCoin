@@ -33,9 +33,9 @@
 * [![QQ](https://img.shields.io/badge/QQ-1040186796-1?style=social&logoColor=fff)](tencent://AddContact/?fromId=45&fromSubId=1&subcmd=all&uin=1040186796&website=www.oicqzone.com)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C297%20hrs%2027%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C305%20hrs%206%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-654%20hrs%2032%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-662%20hrs%2018%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-395.92%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -43,7 +43,7 @@
 
 > 📦 175.3 kB Used in GitHub's Storage 
  > 
-> 🏆 358 Contributions in the Year 2026
+> 🏆 359 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -54,20 +54,20 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                158 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
-🌆 Daytime                472 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.16 % 
-🌃 Evening                415 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.09 % 
-🌙 Night                  1706 commits        ████████████████░░░░░░░░░   62.01 % 
+🌞 Morning                159 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.78 % 
+🌆 Daytime                472 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.15 % 
+🌃 Evening                415 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
+🌙 Night                  1706 commits        ███████████████░░░░░░░░░░   61.99 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
 Monday                   410 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.90 % 
-Tuesday                  384 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
+Tuesday                  384 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
 Wednesday                369 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
 Thursday                 369 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
 Friday                   468 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.01 % 
-Saturday                 341 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.40 % 
+Saturday                 342 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
 Sunday                   410 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.90 % 
 ```
 
@@ -78,47 +78,49 @@ Sunday                   410 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   22 hrs 19 mins      ██████████░░░░░░░░░░░░░░░   39.20 % 
-Markdown                 19 hrs 21 mins      █████████░░░░░░░░░░░░░░░░   34.01 % 
-JavaScript               4 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.11 % 
-C++                      2 hrs 54 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.11 % 
-PowerShell               2 hrs 3 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
+Python                   29 hrs 41 mins      ████████████░░░░░░░░░░░░░   46.02 % 
+Markdown                 18 hrs 58 mins      ███████░░░░░░░░░░░░░░░░░░   29.41 % 
+JavaScript               4 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.83 % 
+C++                      3 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.89 % 
+Other                    2 hrs 15 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
 
 🔥 Editors: 
-Claude Code              55 hrs 39 mins      ████████████████████████░   97.73 % 
-Visual Studio            1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+Claude Code              62 hrs 58 mins      ████████████████████████░   97.60 % 
+Visual Studio            1 hr 19 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
+Codex CLI                13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
 
 🐱‍💻 Projects: 
-claude                   37 hrs 51 mins      █████████████████░░░░░░░░   66.50 % 
-elsfriends-client        5 hrs 34 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
-gm_console               5 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.68 % 
-QVision                  3 hrs 3 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.38 % 
-elsfriends-client-git    2 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.73 % 
+claude                   39 hrs 46 mins      ███████████████░░░░░░░░░░   61.63 % 
+els-closing-server       7 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
+elsfriends-client        5 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.01 % 
+gm_console               4 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.00 % 
+QVision                  3 hrs 32 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.49 % 
 
 💻 Operating System: 
-Windows                  56 hrs 56 mins      █████████████████████████   100.00 % 
+Windows                  64 hrs 32 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 55 hrs 47 mins (97.98%)
+⏱ AI Coding Time: 63 hrs 22 mins (98.21%)
 
-✍️ 51,185 lines written by AI, 17 lines written by hand (99.97% AI-written)
+✍️ 78,741 lines written by AI, 17 lines written by hand (99.98% AI-written)
 
-🔤 44,970,761 Input Tokens, 13,653,346 Output Tokens
+🔤 54,492,386 Input Tokens, 16,755,252 Output Tokens
 
-💵 $11494.80 Estimated AI Cost This Week
+💵 $14279.37 Estimated AI Cost This Week
 
-🧠 60 AI Sessions, 733 AI Prompts
+🧠 58 AI Sessions, 708 AI Prompts
 
-DeepSeek                 57,563 lines        █████████████████████████   100.00 % 
+DeepSeek                 85,802 lines        █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.97% of written lines came from AI
-📄 Detailed Prompter — average 1,244 characters per prompt
+🤖 AI-Driven — 99.98% of written lines came from AI
+📄 Detailed Prompter — average 1,465 characters per prompt
 🔁 Iterative Prompter — average 12 prompts per session
-🚀 High AI Trust — 0.13% of changed lines were hand-edited
+🚀 High AI Trust — 0.09% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -134,5 +136,5 @@ Go                       3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 01:16:08 UTC
+ Last Updated on 06/12/2026 00:28:14 UTC
 <!--END_SECTION:waka-->
