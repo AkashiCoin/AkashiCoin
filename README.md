@@ -33,9 +33,9 @@
 * [![QQ](https://img.shields.io/badge/QQ-1040186796-1?style=social&logoColor=fff)](tencent://AddContact/?fromId=45&fromSubId=1&subcmd=all&uin=1040186796&website=www.oicqzone.com)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C355%20hrs%2051%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C357%20hrs%2021%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-717%20hrs%2024%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-719%20hrs%208%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-393.50%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -43,7 +43,7 @@
 
 > 📦 175.3 kB Used in GitHub's Storage 
  > 
-> 🏆 366 Contributions in the Year 2026
+> 🏆 367 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -55,20 +55,20 @@
 
 ```text
 🌞 Morning                162 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.91 % 
-🌆 Daytime                463 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.90 % 
-🌃 Evening                408 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.90 % 
-🌙 Night                  1706 commits        ████████████████░░░░░░░░░   62.29 % 
+🌆 Daytime                464 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.93 % 
+🌃 Evening                408 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.89 % 
+🌙 Night                  1706 commits        ████████████████░░░░░░░░░   62.26 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   411 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.01 % 
-Tuesday                  385 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.06 % 
-Wednesday                370 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
-Thursday                 356 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
+Monday                   411 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
+Tuesday                  385 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.05 % 
+Wednesday                370 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
+Thursday                 356 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
 Friday                   463 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.90 % 
 Saturday                 343 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.52 % 
-Sunday                   411 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.01 % 
+Sunday                   412 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.04 % 
 ```
 
 
@@ -78,47 +78,47 @@ Sunday                   411 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   20 hrs 21 mins      ████████████░░░░░░░░░░░░░   47.77 % 
-Markdown                 7 hrs 56 mins       █████░░░░░░░░░░░░░░░░░░░░   18.62 % 
-Text                     4 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.17 % 
-Other                    3 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.81 % 
-C++                      1 hr 39 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
+Python                   10 hrs 57 mins      ███████████░░░░░░░░░░░░░░   44.05 % 
+Markdown                 5 hrs 12 mins       █████░░░░░░░░░░░░░░░░░░░░   20.91 % 
+Other                    2 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 % 
+Text                     2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.30 % 
+C++                      1 hr 39 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
 
 🔥 Editors: 
-Claude Code              42 hrs 29 mins      █████████████████████████   99.68 % 
-Visual Studio            8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
+Claude Code              24 hrs 45 mins      █████████████████████████   99.44 % 
+Visual Studio            8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
 
 🐱‍💻 Projects: 
-claude                   23 hrs 38 mins      ██████████████░░░░░░░░░░░   55.43 % 
-els-closing-server       9 hrs 42 mins       ██████░░░░░░░░░░░░░░░░░░░   22.77 % 
-elsfriends-client        5 hrs 47 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.57 % 
-QVision                  3 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.28 % 
-gm_console               22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+claude                   13 hrs 33 mins      ██████████████░░░░░░░░░░░   54.49 % 
+elsfriends-client        4 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   18.13 % 
+els-closing-server       3 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.62 % 
+QVision                  3 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.47 % 
+gm_console               17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
 
 💻 Operating System: 
-Windows                  42 hrs 38 mins      █████████████████████████   100.00 % 
+Windows                  24 hrs 53 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 42 hrs 36 mins (99.95%)
+⏱ AI Coding Time: 24 hrs 52 mins (99.91%)
 
-✍️ 109,325 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 39,799 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 812,896,033 Input Tokens, 18,525,319 Output Tokens
+🔤 788,490,779 Input Tokens, 7,658,784 Output Tokens
 
-💵 $17063.14 Estimated AI Cost This Week
+💵 $9089.37 Estimated AI Cost This Week
 
-🧠 36 AI Sessions, 442 AI Prompts
+🧠 28 AI Sessions, 319 AI Prompts
 
-DeepSeek                 104,739 lines       ██████████████████████░░░   89.64 % 
-Combo:Ds                 12,106 lines        ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
+DeepSeek                 33,872 lines        ██████████████████░░░░░░░   73.67 % 
+Combo:Ds                 12,106 lines        ███████░░░░░░░░░░░░░░░░░░   26.33 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,043 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
+📄 Detailed Prompter — average 917 characters per prompt
+🔁 Iterative Prompter — average 11 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -135,5 +135,5 @@ Go                       3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 07:42:32 UTC
+ Last Updated on 14/12/2026 08:11:36 UTC
 <!--END_SECTION:waka-->
