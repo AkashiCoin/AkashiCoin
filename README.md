@@ -43,7 +43,7 @@
 
 > 📦 175.3 kB Used in GitHub's Storage 
  > 
-> 🏆 385 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -54,10 +54,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                175 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
-🌆 Daytime                488 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
-🌃 Evening                416 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
-🌙 Night                  1708 commits        ███████████████░░░░░░░░░░   61.28 % 
+🌞 Morning                176 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.31 % 
+🌆 Daytime                488 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.50 % 
+🌃 Evening                416 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.92 % 
+🌙 Night                  1708 commits        ███████████████░░░░░░░░░░   61.26 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
@@ -66,8 +66,8 @@ Monday                   414 commits         ████░░░░░░░�
 Tuesday                  388 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
 Wednesday                373 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
 Thursday                 373 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
-Friday                   480 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.22 % 
-Saturday                 345 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.38 % 
+Friday                   481 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
+Saturday                 345 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
 Sunday                   414 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
 ```
 
@@ -78,49 +78,43 @@ Sunday                   414 commits         ████░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   13 hrs 53 mins      ████████████░░░░░░░░░░░░░   47.27 % 
-Other                    9 hrs 13 mins       ████████░░░░░░░░░░░░░░░░░   31.39 % 
-Markdown                 3 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
-JSON                     2 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 % 
-TOML                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
+Python                   8 hrs 22 mins       ████████████████░░░░░░░░░   62.30 % 
+Other                    3 hrs 48 mins       ███████░░░░░░░░░░░░░░░░░░   28.32 % 
+Markdown                 1 hr 12 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.96 % 
+JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
 
 🔥 Editors: 
-Claude Code              16 hrs 22 mins      ██████████████░░░░░░░░░░░   55.71 % 
-Codex CLI                13 hrs 1 min        ███████████░░░░░░░░░░░░░░   44.29 % 
+Codex CLI                13 hrs 14 mins      █████████████████████████   98.49 % 
+Claude Code              12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
 
 🐱‍💻 Projects: 
-claude                   17 hrs 7 mins       ███████████████░░░░░░░░░░   58.28 % 
-els-closing-server       12 hrs 7 mins       ██████████░░░░░░░░░░░░░░░   41.24 % 
-els-closing-launcher     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
-Sakura                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
-new-api                  1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+els-closing-server       9 hrs 28 mins       ██████████████████░░░░░░░   70.42 % 
+claude                   3 hrs 58 mins       ███████░░░░░░░░░░░░░░░░░░   29.58 % 
 
 💻 Operating System: 
-Windows                  29 hrs 23 mins      █████████████████████████   100.00 % 
+Windows                  13 hrs 26 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 29 hrs 23 mins (100.0%)
+⏱ AI Coding Time: 13 hrs 26 mins (100.0%)
 
-✍️ 30,188 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 5,816 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 69,848,829 Input Tokens, 4,852,272 Output Tokens
+🔤 41,143,685 Input Tokens, 1,466,426 Output Tokens
 
-💵 $5542.57 Estimated AI Cost This Week
+💵 $292.86 Estimated AI Cost This Week
 
-🧠 63 AI Sessions, 183 AI Prompts
+🧠 46 AI Sessions, 69 AI Prompts
 
-K                        14,322 lines        ███████████░░░░░░░░░░░░░░   45.35 % 
-DeepSeek                 13,290 lines        ███████████░░░░░░░░░░░░░░   42.08 % 
-Tencent Hy               3,371 lines         ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
-GPT                      600 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
+GPT                      7,156 lines         █████████████████████████   100.00 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,887 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📄 Detailed Prompter — average 1,221 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -137,5 +131,5 @@ Go                       3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 23:52:06 UTC
+ Last Updated on 02/01/2027 00:00:27 UTC
 <!--END_SECTION:waka-->
